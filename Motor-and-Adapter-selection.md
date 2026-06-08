@@ -105,7 +105,7 @@ The system consists of:
 |------------|----------|----------|
 | 200 RPM DC Geared Motor | 12 V | 0.8 A |
 | SG90 Servo Motor | 5 V | 0.25 A |
-| Arduino Uno | 5 V | 0.05 A |
+
 
 Total current requirement:
 
