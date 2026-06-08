@@ -99,36 +99,8 @@ Therefore, the SG90 servo motor was selected for operating the waste-diversion g
 
 ## 7.2 Adapter Selection
 
-The system consists of:
+### ADAPTER CALCULATIONS:
 
-| Component | Voltage | Current |
-|------------|----------|----------|
-| 200 RPM DC Geared Motor | 12 V | 0.8 A |
-| SG90 Servo Motor | 5 V | 0.25 A |
+POWER VALUE = 12 × 2 = 24 W
 
-
-Total current requirement:
-
-Itotal = 0.8 + 0.25 + 0.05
-
-Itotal = 1.10 A
-
-Including a safety factor of 1.5:
-
-Idesign = 1.10 × 1.5
-
-Idesign = 1.65 A
-
-Therefore, a standard **12V, 2A DC adapter** was selected to provide sufficient power for the DC motor, servo motor, and Arduino controller.
-
-### Selected Adapter
-
-| Parameter | Value |
-|------------|---------|
-| Adapter Type | DC Power Adapter |
-| Output Voltage | 12 V |
-| Output Current | 2 A |
-| Output Power | 24 W |
-| Application | Complete System Power Supply |
-
-Therefore, a 12V–2A adapter was selected because it satisfies the voltage and current requirements of the entire waste segregation system while providing adequate safety margin.
+BASED ON THE POWER VALUE CALCULATIONS A 12V-2A ADAPTER IS SUITABLE TO RUN THE MOTORS.
